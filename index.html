@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WITAJ W PIEKLE | Halloween 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Nosifer&family=Butcherman&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <div class="bg-overlay"></div>
+    
+    <header class="header">
+        <h1 class="glitch" data-text="HAPPY HALLOWEEN">HAPPY HALLOWEEN</h1>
+        <p class="subheader blood">Weź głęboki oddech... jeśli jeszcze możesz</p>
+    </header>
+
+    <main>
+        <section class="sound-section">
+            <h2 class="creepy-title">STRASZNE DŹWIĘKI</h2>
+            <button class="creepy-btn" onclick="playAmbient()">Włącz atmosferę grozy</button>
+            <button class="creepy-btn stop" onclick="stopAmbient()">Zatrzymaj</button>
+        </section>
+
+        <section class="jumpscare-section">
+            <h2 class="creepy-title">NIE KLIKAJ TEGO...</h2>
+            <button id="jumpscare-btn" class="jumpscare-btn">Kliknij jeśli się nie boisz</button>
+        </section>
+    </main>
+
+    <footer class="footer blood">
+        © 2025 Wszelkie prawa do koszmarów zastrzeżone
+    </footer>
+
+    <!-- Duchy -->
+    <div class="ghost" id="ghost1"></div>
+    <div class="ghost" id="ghost2"></div>
+    <div class="ghost" id="ghost3"></div>
+
+    <audio id="ambient" loop>
+        <source src="assets/sounds/creepy-ambient.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="scream">
+        <source src="assets/sounds/jumpscare-scream.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
